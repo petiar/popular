@@ -1,0 +1,10 @@
+uuid: cf2c2b68-e844-4628-9ffb-9c0fd465ca74
+langcode: sk
+status: true
+dependencies:
+  module:
+    - taxonomy
+id: taxonomy_term.token
+label: Token
+targetEntityType: taxonomy_term
+cache: true

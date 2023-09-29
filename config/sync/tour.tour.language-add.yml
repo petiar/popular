@@ -1,0 +1,34 @@
+uuid: 0d8f14cb-cbf4-421b-8923-4930c1a91a94
+langcode: sk
+status: true
+dependencies:
+  module:
+    - language
+_core:
+  default_config_hash: vcDd9H0uIlyOQGoVAJuD3ADMnQeRR_X3B-ojyb8Cbnc
+id: language-add
+label: 'Pridanie jazykov'
+module: language
+routes:
+  -
+    route_name: language.add
+tips:
+  language-add-overview:
+    id: language-add-overview
+    plugin: text
+    label: 'Pridanie jazykov'
+    weight: 1
+    body: '<p>Táto stránka vám umožňuje pridať bežný jazyk na vašu stránku.</p><p>Pokiaľ vami želaný jazyk nie je dostupný, môžete pridať vlastný jazyk.</p>'
+  language-add-choose:
+    id: language-add-choose
+    plugin: text
+    label: 'Vyberte jazyk'
+    weight: 2
+    selector: '#edit-predefined-langcode'
+    body: '<p>Choose a language from the list, or choose "Custom language..." at the end of the list.</p><p>Click the "Add language" button when you are done choosing your language.</p><p>When adding a custom language, you will get an additional form where you can provide the name, code, and direction of the language.</p>'
+  language-add-continue:
+    id: language-add-continue
+    plugin: text
+    label: 'Continuing on'
+    weight: 3
+    body: '<p>Now that you have an overview of the "Add languages" feature, you can continue by:<ul><li>Adding a language</li><li>Adding a custom language</li><li><a href="[site:url]admin/config/regional/language">Viewing configured languages</a></li></ul></p>'

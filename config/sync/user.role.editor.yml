@@ -1,0 +1,42 @@
+uuid: 46519648-d217-499f-9226-647fe71d2bc3
+langcode: en
+status: true
+dependencies:
+  config:
+    - filter.format.filtered_html
+    - filter.format.full_html
+    - node.type.page
+    - node.type.vydanie
+  module:
+    - contextual
+    - filter
+    - node
+    - system
+    - toolbar
+id: editor
+label: editor
+weight: 3
+is_admin: null
+permissions:
+  - 'access administration pages'
+  - 'access content overview'
+  - 'access contextual links'
+  - 'access site in maintenance mode'
+  - 'access toolbar'
+  - 'access user profiles'
+  - 'administer nodes'
+  - 'administer users'
+  - 'change own username'
+  - 'create vydanie content'
+  - 'delete any page content'
+  - 'delete any vydanie content'
+  - 'delete own page content'
+  - 'delete own vydanie content'
+  - 'edit any page content'
+  - 'edit any vydanie content'
+  - 'edit own page content'
+  - 'edit own vydanie content'
+  - 'use text format filtered_html'
+  - 'use text format full_html'
+  - 'view own unpublished content'
+  - 'view the administration theme'

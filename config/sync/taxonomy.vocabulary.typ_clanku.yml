@@ -1,0 +1,8 @@
+uuid: 0fe65741-9963-42a1-9847-0db5ca3381e7
+langcode: sk
+status: true
+dependencies: {  }
+name: 'Typ článku'
+vid: typ_clanku
+description: ''
+weight: 0

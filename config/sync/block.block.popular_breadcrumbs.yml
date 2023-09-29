@@ -1,0 +1,22 @@
+uuid: 6db1dac4-2a22-4c47-a16a-e4141b2f2d51
+langcode: sk
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - popular
+_core:
+  default_config_hash: h3L1a8Aug_siJWYmhNpQ1dsgKBxb1ID81VK7hUh1xrk
+id: popular_breadcrumbs
+theme: popular
+region: breadcrumb
+weight: 0
+provider: null
+plugin: system_breadcrumb_block
+settings:
+  id: system_breadcrumb_block
+  label: Breadcrumbs
+  label_display: '0'
+  provider: system
+visibility: {  }

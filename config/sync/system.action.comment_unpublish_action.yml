@@ -1,0 +1,13 @@
+uuid: f7a61a68-50cd-45e5-88f0-a568ddfc91c6
+langcode: sk
+status: true
+dependencies:
+  module:
+    - comment
+_core:
+  default_config_hash: tWOIjSMobEWOFZddMkNqb9JySbOVwE1diC6NRqcfLTk
+id: comment_unpublish_action
+label: 'Nezverejnený komentár'
+type: comment
+plugin: 'entity:unpublish_action:comment'
+configuration: {  }

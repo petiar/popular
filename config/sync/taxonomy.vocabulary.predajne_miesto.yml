@@ -1,0 +1,8 @@
+uuid: fdcc621b-c558-441f-a1a5-37d393ccbb0b
+langcode: sk
+status: true
+dependencies: {  }
+name: 'Predajné miesto'
+vid: predajne_miesto
+description: ''
+weight: 0

@@ -1,0 +1,11 @@
+uuid: 1bb39e05-5abe-4979-a609-342c94fb1861
+langcode: sk
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: eNX6lLCKDaY83nCMh20My---y03KbiFlv802DKCCpvg
+id: und
+label: Neurčené
+direction: ltr
+weight: 2
+locked: true

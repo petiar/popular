@@ -1,0 +1,10 @@
+uuid: 2e582779-5666-4b6c-aa4c-8cf0f138e1e7
+langcode: sk
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: yoNVreoTdTZTY7GuE8fI9Jmxqdz8vlo4ZJKixMNSosw
+name: Štítky
+vid: tags
+description: 'Use tags to group articles on similar topics into categories.'
+weight: 0

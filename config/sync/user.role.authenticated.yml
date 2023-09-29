@@ -1,0 +1,26 @@
+uuid: 9030850e-abca-4831-9940-f2eaa1d48beb
+langcode: sk
+status: true
+dependencies:
+  module:
+    - comment
+    - commerce_checkout
+    - media
+    - search
+    - system
+_core:
+  default_config_hash: I44QAB4es39lNzMQWiJLq2dfjX7VRSOzT_5KzAcUq_M
+id: authenticated
+label: 'Prihlásený používateľ'
+weight: 1
+is_admin: false
+permissions:
+  - 'access checkout'
+  - 'access comments'
+  - 'access content'
+  - 'access user profiles'
+  - 'post comments'
+  - 'search content'
+  - 'skip comment approval'
+  - 'use advanced search'
+  - 'view media'

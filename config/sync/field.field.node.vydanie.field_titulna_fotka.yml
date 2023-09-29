@@ -1,0 +1,29 @@
+uuid: d30129a0-b02c-41b9-8f28-7162b7fe0a83
+langcode: sk
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_titulna_fotka
+    - media.type.image
+    - node.type.vydanie
+id: node.vydanie.field_titulna_fotka
+field_name: field_titulna_fotka
+entity_type: node
+bundle: vydanie
+label: 'Titulná fotka'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

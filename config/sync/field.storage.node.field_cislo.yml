@@ -1,0 +1,20 @@
+uuid: bce4e75e-0ba8-4f53-bf77-4b401d7df06e
+langcode: sk
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_cislo
+field_name: field_cislo
+entity_type: node
+type: integer
+settings:
+  unsigned: false
+  size: normal
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

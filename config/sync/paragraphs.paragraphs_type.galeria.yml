@@ -1,0 +1,10 @@
+uuid: 475795fb-33d0-487b-a788-c23d6ca57357
+langcode: sk
+status: true
+dependencies: {  }
+id: galeria
+label: Galéria
+icon_uuid: null
+icon_default: null
+description: 'Tento paragraf slúži na vloženie obrázkovej galérie do textu.'
+behavior_plugins: {  }

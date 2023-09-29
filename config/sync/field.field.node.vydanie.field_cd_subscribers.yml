@@ -1,0 +1,29 @@
+uuid: dfa42323-6095-409f-8f96-ada6962a4499
+langcode: sk
+status: true
+dependencies:
+  config:
+    - commerce_product.commerce_product_type.cd
+    - field.storage.node.field_cd_subscribers
+    - node.type.vydanie
+id: node.vydanie.field_cd_subscribers
+field_name: field_cd_subscribers
+entity_type: node
+bundle: vydanie
+label: 'CD pre predplatiteľov'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:commerce_product'
+  handler_settings:
+    target_bundles:
+      cd: cd
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

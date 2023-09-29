@@ -1,0 +1,27 @@
+uuid: 72385119-315d-4ce9-97a3-427c78534d0a
+langcode: sk
+status: true
+dependencies:
+  module:
+    - commerce_product
+    - options
+id: commerce_product.field_distribution_channel
+field_name: field_distribution_channel
+entity_type: commerce_product
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: '1'
+      label: 'V stánkoch'
+    -
+      value: '2'
+      label: 'Pre predplatiteľov'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

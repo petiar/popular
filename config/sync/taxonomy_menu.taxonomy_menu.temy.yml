@@ -1,0 +1,16 @@
+uuid: 42f68b36-d6bc-435d-97d4-f46193696b0d
+langcode: sk
+status: true
+dependencies:
+  config:
+    - system.menu.main
+    - taxonomy.vocabulary.typ_clanku
+id: temy
+label: Témy
+vocabulary: typ_clanku
+menu: main
+expanded: true
+depth: 0
+menu_parent: 'admin:'
+description_field_name: name
+use_term_weight_order: true

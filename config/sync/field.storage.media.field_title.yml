@@ -1,0 +1,21 @@
+uuid: 3c08898f-1ce0-4e1d-86b8-36fc03137e98
+langcode: sk
+status: true
+dependencies:
+  module:
+    - media
+id: media.field_title
+field_name: field_title
+entity_type: media
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

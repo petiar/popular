@@ -1,0 +1,12 @@
+uuid: 2106d5fd-1412-4ff4-8311-6cd2fcde67cb
+langcode: sk
+status: true
+dependencies:
+  module:
+    - user
+_core:
+  default_config_hash: flXhTcp55yLcyy7ZLOhPGKGZobZQJdkAFVWV3LseiuI
+id: user.register
+label: Registrovať
+targetEntityType: user
+cache: true

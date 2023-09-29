@@ -1,0 +1,12 @@
+uuid: d4ecd2d3-75b5-40c6-b14c-187daa58589f
+langcode: sk
+status: true
+dependencies:
+  module:
+    - commerce_order
+_core:
+  default_config_hash: zGcQPC5MWgNSsQxarSWsXNIVpjb_vDAdcDLPupYmxQ8
+id: commerce_order.user
+label: Používateľ
+targetEntityType: commerce_order
+cache: true

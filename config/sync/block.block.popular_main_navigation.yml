@@ -1,0 +1,27 @@
+uuid: d04a42d9-f4db-4e2e-a433-0b3795768930
+langcode: sk
+status: true
+dependencies:
+  config:
+    - system.menu.main
+  module:
+    - system
+  theme:
+    - popular
+_core:
+  default_config_hash: IhspuUsAVc3bnir9U4jkouv8d6HnsStYez8-8l7JLZg
+id: popular_main_navigation
+theme: popular
+region: nav_main
+weight: 0
+provider: null
+plugin: 'system_menu_block:main'
+settings:
+  id: 'system_menu_block:main'
+  label: 'Main navigation'
+  label_display: '0'
+  provider: system
+  level: 1
+  depth: 0
+  expand_all_items: true
+visibility: {  }

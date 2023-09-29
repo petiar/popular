@@ -1,0 +1,22 @@
+uuid: f58a6964-9c83-4a21-8873-156e31bfa3fe
+langcode: sk
+status: true
+dependencies:
+  theme:
+    - popular
+_core:
+  default_config_hash: QAda7hnFwkvU_xowUfI0Lv_vD4taW5gAye5K5FmoO6A
+id: popular_local_tasks
+theme: popular
+region: content
+weight: -4
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: Záložky
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: true
+visibility: {  }

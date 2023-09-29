@@ -1,0 +1,23 @@
+uuid: c7da7b61-762b-4a54-9b8f-3622d1475dd6
+langcode: sk
+status: true
+dependencies:
+  module:
+    - search
+  theme:
+    - popular
+_core:
+  default_config_hash: WbEXngD5Cfs6aqxHPFUxPakvzs4PAbBxBPJeZ-2UHkE
+id: popular_search_form
+theme: popular
+region: nav_additional
+weight: 0
+provider: null
+plugin: search_form_block
+settings:
+  id: search_form_block
+  label: Vyhľadávanie
+  label_display: '0'
+  provider: search
+  page_id: ''
+visibility: {  }

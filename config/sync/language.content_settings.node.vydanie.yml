@@ -1,0 +1,11 @@
+uuid: f3981bae-b3e1-44ca-b0d7-5d7d0eef9d15
+langcode: sk
+status: true
+dependencies:
+  config:
+    - node.type.vydanie
+id: node.vydanie
+target_entity_type_id: node
+target_bundle: vydanie
+default_langcode: site_default
+language_alterable: false

@@ -1,0 +1,22 @@
+uuid: 16528379-35c3-41ae-a168-703e04ff1645
+langcode: sk
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.obrazok.field_obrazok
+    - paragraphs.paragraphs_type.obrazok
+id: paragraph.obrazok.default
+targetEntityType: paragraph
+bundle: obrazok
+mode: default
+content:
+  field_obrazok:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

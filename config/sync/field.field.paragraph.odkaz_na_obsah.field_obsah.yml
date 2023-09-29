@@ -1,0 +1,33 @@
+uuid: 88b33ecc-3e03-4077-8b97-7c7e5a67dede
+langcode: sk
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_obsah
+    - node.type.article
+    - node.type.page
+    - node.type.vydanie
+    - paragraphs.paragraphs_type.odkaz_na_obsah
+id: paragraph.odkaz_na_obsah.field_obsah
+field_name: field_obsah
+entity_type: paragraph
+bundle: odkaz_na_obsah
+label: Obsah
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      vydanie: vydanie
+      page: page
+      article: article
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: page
+field_type: entity_reference

@@ -1,0 +1,19 @@
+uuid: a13f29d1-868e-4049-ba15-600a17dba415
+langcode: sk
+status: true
+dependencies:
+  config:
+    - field.storage.media.field_title
+    - media.type.remote_video
+id: media.remote_video.field_title
+field_name: field_title
+entity_type: media
+bundle: remote_video
+label: Názov
+description: 'Názov videa.'
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

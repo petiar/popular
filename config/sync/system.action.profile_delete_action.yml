@@ -1,0 +1,16 @@
+uuid: c50a0bc2-5d78-45a4-ae30-3d791699401c
+langcode: sk
+status: true
+dependencies:
+  module:
+    - profile
+  enforced:
+    module:
+      - profile
+_core:
+  default_config_hash: eoobeznDDPWSXzEXh6a3AT21rMluXtseCPjsguEgHKs
+id: profile_delete_action
+label: 'Odstrániť vybraný profil'
+type: profile
+plugin: 'entity:delete_action:profile'
+configuration: {  }

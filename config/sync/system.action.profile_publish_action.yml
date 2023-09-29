@@ -1,0 +1,16 @@
+uuid: b4daae53-ba2f-4696-ab1b-3de493151095
+langcode: sk
+status: true
+dependencies:
+  module:
+    - profile
+  enforced:
+    module:
+      - profile
+_core:
+  default_config_hash: jjClImKlBhvh__KZnX6YkW_Kc1yZvqXODbUHt30A8z4
+id: profile_publish_action
+label: 'Zverejniť vybraný profil'
+type: profile
+plugin: 'entity:publish_action:profile'
+configuration: {  }

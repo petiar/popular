@@ -1,0 +1,21 @@
+uuid: 79f4b5f5-555a-42a8-9404-facd05afd194
+langcode: sk
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.odkaz_na_obsah.field_obsah
+    - paragraphs.paragraphs_type.odkaz_na_obsah
+id: paragraph.odkaz_na_obsah.default
+targetEntityType: paragraph
+bundle: odkaz_na_obsah
+mode: default
+content:
+  field_obsah:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

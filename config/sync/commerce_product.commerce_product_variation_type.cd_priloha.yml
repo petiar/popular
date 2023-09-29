@@ -1,0 +1,10 @@
+uuid: e303a8a6-f5b3-496e-a812-820ffc840931
+langcode: sk
+status: true
+dependencies: {  }
+id: cd_priloha
+label: 'CD príloha'
+traits: {  }
+locked: false
+orderItemType: default
+generateTitle: false

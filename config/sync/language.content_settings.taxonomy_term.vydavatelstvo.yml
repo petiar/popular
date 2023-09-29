@@ -1,0 +1,11 @@
+uuid: 0fd95b1f-381d-4dfb-8b39-5cd148c12ae4
+langcode: sk
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.vydavatelstvo
+id: taxonomy_term.vydavatelstvo
+target_entity_type_id: taxonomy_term
+target_bundle: vydavatelstvo
+default_langcode: site_default
+language_alterable: false

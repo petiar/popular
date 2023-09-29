@@ -1,0 +1,15 @@
+uuid: cb39c4eb-51a5-4ecf-b80e-9e68718d851e
+langcode: sk
+status: true
+dependencies:
+  module:
+    - commerce_order
+  enforced:
+    module:
+      - commerce_cart
+_core:
+  default_config_hash: BeqBf6Mm59Nebv4SsV0yvK5EspkCegPqvwnqwEBvEp0
+id: commerce_order_item.add_to_cart
+label: 'Vložiť do košíka'
+targetEntityType: commerce_order_item
+cache: true

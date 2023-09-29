@@ -1,0 +1,28 @@
+uuid: 876e0f89-2f21-4b49-8264-963d618ffd16
+langcode: sk
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_text
+    - filter.format.basic_html
+    - filter.format.filtered_html
+    - filter.format.restricted_html
+    - paragraphs.paragraphs_type.textovy_blok
+  module:
+    - text
+id: paragraph.textovy_blok.field_text
+field_name: field_text
+entity_type: paragraph
+bundle: textovy_blok
+label: Text
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - filtered_html
+    - basic_html
+    - restricted_html
+field_type: text_long

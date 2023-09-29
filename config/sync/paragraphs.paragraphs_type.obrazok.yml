@@ -1,0 +1,10 @@
+uuid: a46b2e5b-aa39-4d7b-8366-5156a7bd2deb
+langcode: sk
+status: true
+dependencies: {  }
+id: obrazok
+label: Obrázok
+icon_uuid: null
+icon_default: null
+description: 'Tento paragraf slúži na vloženie 1 obrázku do textu.'
+behavior_plugins: {  }

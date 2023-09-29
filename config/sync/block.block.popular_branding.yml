@@ -1,0 +1,25 @@
+uuid: e59dc106-deee-4180-a4d9-dcd09b4eb6ed
+langcode: sk
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - popular
+_core:
+  default_config_hash: 8lXqG_mqxq5_V8USsRcFmscqAmwHAWHYgAAi8TFNBEI
+id: popular_branding
+theme: popular
+region: nav_branding
+weight: -6
+provider: null
+plugin: system_branding_block
+settings:
+  id: system_branding_block
+  label: 'Site branding'
+  label_display: '0'
+  provider: system
+  use_site_logo: false
+  use_site_name: true
+  use_site_slogan: false
+visibility: {  }

@@ -1,0 +1,28 @@
+uuid: 08bc879e-3be8-4931-bf66-1ddc82d0b38f
+langcode: sk
+status: true
+dependencies:
+  config:
+    - crop.type.stvorec
+  module:
+    - crop
+_core:
+  default_config_hash: Y9NmnZHQq20ASSyTNA6JnwtWrJJiSajOehGDtmUFdM0
+name: medium
+label: 'Medium (220×220)'
+effects:
+  bddf0d06-42f9-4c75-a700-a33cafa25ea0:
+    uuid: bddf0d06-42f9-4c75-a700-a33cafa25ea0
+    id: image_scale
+    weight: -9
+    data:
+      width: 220
+      height: 220
+      upscale: false
+  0c16b7da-b6d2-4b81-a065-91113d68d349:
+    uuid: 0c16b7da-b6d2-4b81-a065-91113d68d349
+    id: crop_crop
+    weight: -10
+    data:
+      crop_type: stvorec
+      automatic_crop_provider: null

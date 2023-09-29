@@ -1,0 +1,11 @@
+uuid: 9cb6b803-e4f9-448e-ad01-b05ccc10c73b
+langcode: sk
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.styl_clanku
+id: taxonomy_term.styl_clanku
+target_entity_type_id: taxonomy_term
+target_bundle: styl_clanku
+default_langcode: site_default
+language_alterable: false

@@ -1,0 +1,23 @@
+uuid: 29042698-d0a2-49c7-bd57-597dd3f92f8d
+langcode: sk
+status: true
+dependencies:
+  module:
+    - node
+  theme:
+    - olivero
+_core:
+  default_config_hash: 0gq3VPg-_UM69FCCWurLFIrrnIjC2HLKhwo9iQNtcUo
+id: olivero_syndicate
+theme: olivero
+region: social
+weight: 0
+provider: null
+plugin: node_syndicate_block
+settings:
+  id: node_syndicate_block
+  label: 'Kanál správ RSS'
+  label_display: '0'
+  provider: node
+  block_count: 10
+visibility: {  }

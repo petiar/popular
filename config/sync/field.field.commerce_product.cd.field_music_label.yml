@@ -1,0 +1,19 @@
+uuid: 9519cbd1-e161-4648-9cf6-3a31bdace6b7
+langcode: sk
+status: true
+dependencies:
+  config:
+    - commerce_product.commerce_product_type.cd
+    - field.storage.commerce_product.field_music_label
+id: commerce_product.cd.field_music_label
+field_name: field_music_label
+entity_type: commerce_product
+bundle: cd
+label: Vydavateľstvo
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

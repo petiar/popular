@@ -1,0 +1,10 @@
+uuid: b307658e-ec3b-40b3-877a-360bdad77a75
+langcode: sk
+status: true
+dependencies: {  }
+id: odkaz_na_obsah
+label: 'Odkaz na obsah'
+icon_uuid: null
+icon_default: null
+description: 'Toto je typ paragrafu, prostredníctvom ktorého je možné do článku vložiť odkaz na iný obsah na stránke.'
+behavior_plugins: {  }

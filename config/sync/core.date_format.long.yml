@@ -1,0 +1,10 @@
+uuid: 74f2813a-d669-41fc-9ffa-8e6d15fa3d67
+langcode: sk
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: og8sWXhBuHbLMw3CoiBEZjgqSyhFBFmcbUW_wLcfNbo
+id: long
+label: 'Default long date'
+locked: false
+pattern: 'l, j. F Y - H:i'

@@ -1,0 +1,21 @@
+uuid: 8e304c6a-f05f-4913-8b34-8558b26143c1
+langcode: sk
+status: true
+dependencies:
+  module:
+    - commerce_product
+id: commerce_product.field_music_label
+field_name: field_music_label
+entity_type: commerce_product
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

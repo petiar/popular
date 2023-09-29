@@ -1,0 +1,24 @@
+uuid: eefbff46-1ae6-4ec2-b137-e367f31864bc
+langcode: sk
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.obrazok.field_obrazok
+    - paragraphs.paragraphs_type.obrazok
+  module:
+    - media_library
+id: paragraph.obrazok.default
+targetEntityType: paragraph
+bundle: obrazok
+mode: default
+content:
+  field_obrazok:
+    type: media_library_widget
+    weight: 0
+    region: content
+    settings:
+      media_types: {  }
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

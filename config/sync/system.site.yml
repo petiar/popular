@@ -1,0 +1,14 @@
+_core:
+  default_config_hash: VDJxTZtQR21qB4lvOq8zszJZLvLKrSPQpdn2E3T71Ww
+langcode: sk
+uuid: 43675bf9-7897-482b-967f-0deea7ba6bf8
+name: Populár
+mail: admin@example.com
+slogan: ''
+page:
+  403: ''
+  404: ''
+  front: /titulka
+admin_compact_mode: false
+weight_select_max: 100
+default_langcode: sk

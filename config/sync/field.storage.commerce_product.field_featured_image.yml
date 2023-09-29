@@ -1,0 +1,20 @@
+uuid: 2d35b5fa-0ac9-408d-9756-0eb281a75a9e
+langcode: sk
+status: true
+dependencies:
+  module:
+    - commerce_product
+    - media
+id: commerce_product.field_featured_image
+field_name: field_featured_image
+entity_type: commerce_product
+type: entity_reference
+settings:
+  target_type: media
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

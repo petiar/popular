@@ -1,0 +1,41 @@
+uuid: 27a57c63-ad33-438e-91e9-44b8dadd3186
+langcode: sk
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_content
+    - node.type.article
+  module:
+    - entity_reference_revisions
+id: node.article.field_content
+field_name: field_content
+entity_type: node
+bundle: article
+label: Obsah
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles: null
+    negate: 1
+    target_bundles_drag_drop:
+      galeria:
+        weight: 6
+        enabled: false
+      obrazok:
+        weight: 7
+        enabled: false
+      odkaz_na_obsah:
+        weight: 8
+        enabled: false
+      textovy_blok:
+        weight: 9
+        enabled: false
+      video:
+        weight: 10
+        enabled: false
+field_type: entity_reference_revisions

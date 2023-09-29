@@ -1,0 +1,19 @@
+uuid: 5d1aa317-b4e4-4c96-b4ed-5832a6e79570
+langcode: sk
+status: true
+dependencies:
+  config:
+    - commerce_product.commerce_product_type.cd
+    - field.storage.commerce_product.field_band
+id: commerce_product.cd.field_band
+field_name: field_band
+entity_type: commerce_product
+bundle: cd
+label: 'Názov skupiny'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

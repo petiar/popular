@@ -1,0 +1,22 @@
+uuid: 4c426e37-7058-4a5c-8533-ca9d3565b665
+langcode: sk
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - popular
+_core:
+  default_config_hash: 2fA06ChvCDDsitgA8kwmOotpZ3A-IoL9lWO6wphBKlU
+id: popular_content
+theme: popular
+region: content
+weight: -1
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: 'Hlavný obsah stránky'
+  label_display: '0'
+  provider: system
+visibility: {  }

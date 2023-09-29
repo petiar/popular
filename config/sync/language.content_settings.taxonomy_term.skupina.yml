@@ -1,0 +1,11 @@
+uuid: 8500fe53-05ea-4afb-b3d4-98b231b08b65
+langcode: sk
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.skupina
+id: taxonomy_term.skupina
+target_entity_type_id: taxonomy_term
+target_bundle: skupina
+default_langcode: site_default
+language_alterable: false

@@ -1,0 +1,23 @@
+uuid: 27ac2ef8-4098-4a00-9aaf-887b24b5ce05
+langcode: sk
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_cislo
+    - node.type.vydanie
+id: node.vydanie.field_cislo
+field_name: field_cislo
+entity_type: node
+bundle: vydanie
+label: Číslo
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

@@ -1,0 +1,20 @@
+uuid: 7ad0e797-5378-425c-9145-dc368b240653
+langcode: sk
+status: true
+dependencies:
+  module:
+    - node
+    - paragraphs
+id: paragraph.field_obsah
+field_name: field_obsah
+entity_type: paragraph
+type: entity_reference
+settings:
+  target_type: node
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

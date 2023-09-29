@@ -1,0 +1,12 @@
+uuid: dac98885-a25e-466c-ae15-58a9bd2a8b1d
+langcode: sk
+status: true
+dependencies:
+  module:
+    - paragraphs
+_core:
+  default_config_hash: h3BeHVei4Lnyqbkao3YiF4KqoY-DhRvUNfEgKG8Rgjg
+id: paragraph.preview
+label: Náhľad
+targetEntityType: paragraph
+cache: true

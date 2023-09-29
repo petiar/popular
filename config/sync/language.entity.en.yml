@@ -1,0 +1,11 @@
+uuid: 049ca6b4-fe59-43e0-a3a4-b91af3bb1371
+langcode: sk
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: lBXDpdDPXQtrfTJQhr6MjRJJEEyYSoRJ0acdvHLsWeA
+id: en
+label: Angličtina
+direction: ltr
+weight: 0
+locked: false

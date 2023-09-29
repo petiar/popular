@@ -1,0 +1,13 @@
+uuid: 59bfa016-2a35-41ff-b8a5-b9113b33c38e
+langcode: sk
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: t43OqwzP3CTbcAagSsWKNy6KwMm_zShXo3c4-So6rQg
+id: node_delete_action
+label: 'Odstrániť obsah'
+type: node
+plugin: 'entity:delete_action:node'
+configuration: {  }

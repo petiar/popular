@@ -1,0 +1,22 @@
+uuid: 7a136bce-f8a9-417f-8b87-4adc209589f2
+langcode: sk
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - popular
+_core:
+  default_config_hash: cXUWD_9rISNzk1eFTxnac8G2HWKkQkiBxDbh7hWYJUU
+id: popular_messages
+theme: popular
+region: content
+weight: -7
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: Správy
+  label_display: '0'
+  provider: system
+visibility: {  }

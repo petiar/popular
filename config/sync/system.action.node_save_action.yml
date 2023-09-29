@@ -1,0 +1,13 @@
+uuid: 7b10bb0b-ee1d-4e54-9004-faf956cae610
+langcode: sk
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: LhdsoZPL_pFas2fjaAWue4zvrQ_tEVofLYtcNec-JGM
+id: node_save_action
+label: 'Uložiť obsah'
+type: node
+plugin: 'entity:save_action:node'
+configuration: {  }

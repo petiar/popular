@@ -1,0 +1,29 @@
+uuid: 825473ca-d8e6-4cd8-ad75-536bc33f9a55
+langcode: sk
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_referenced_release
+    - node.type.article
+    - node.type.vydanie
+id: node.article.field_referenced_release
+field_name: field_referenced_release
+entity_type: node
+bundle: article
+label: 'Článok patrí k časopisu'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      vydanie: vydanie
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

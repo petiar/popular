@@ -1,0 +1,23 @@
+uuid: b1987231-6db9-4f49-a27a-eafbe5d7eb19
+langcode: sk
+status: true
+dependencies:
+  module:
+    - comment
+    - commerce_checkout
+    - media
+    - search
+    - system
+_core:
+  default_config_hash: 6WavjUYXIegP9AAg2zXGx54MWIVoomC3SZhNiqe-Dyk
+id: anonymous
+label: 'Anonymný používateľ'
+weight: 0
+is_admin: false
+permissions:
+  - 'access checkout'
+  - 'access comments'
+  - 'access content'
+  - 'search content'
+  - 'use advanced search'
+  - 'view media'

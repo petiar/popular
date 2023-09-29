@@ -1,0 +1,12 @@
+uuid: 495c17df-5c9e-4476-bca6-e8507cecd4c6
+langcode: sk
+status: false
+dependencies:
+  module:
+    - user
+_core:
+  default_config_hash: mQIF_foYjmnVSr9MpcD4CTaJE_FpO1AyDd_DskztGhM
+id: user.full
+label: 'Používateľský účet'
+targetEntityType: user
+cache: true

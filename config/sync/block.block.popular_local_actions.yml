@@ -1,0 +1,20 @@
+uuid: 822cf801-2c10-4c4a-80fa-7d0133bcdccf
+langcode: sk
+status: true
+dependencies:
+  theme:
+    - popular
+_core:
+  default_config_hash: U_MB8_MYjcrb6X6QlawGLzOFjxkzr3Fb915Eia2Arj8
+id: popular_local_actions
+theme: popular
+region: content
+weight: -2
+provider: null
+plugin: local_actions_block
+settings:
+  id: local_actions_block
+  label: 'Primary admin actions'
+  label_display: '0'
+  provider: core
+visibility: {  }

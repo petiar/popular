@@ -1,0 +1,83 @@
+uuid: d8746571-6a83-4520-b6b8-2f3b491f5532
+langcode: sk
+status: true
+dependencies: {  }
+id: upgrade_commerce1_product_variation_cd_priloha
+class: Drupal\migrate\Plugin\Migration
+field_plugin_method: null
+cck_plugin_method: null
+migration_tags:
+  - 'Drupal 7'
+  - Commerce
+  - Content
+migration_group: migrate_drupal_7
+label: 'Commerce product variation (cd_priloha)'
+source:
+  plugin: commerce1_product
+  product_variation_type: cd_priloha
+process:
+  variation_id:
+    -
+      plugin: get
+      source: product_id
+  revision_id:
+    -
+      plugin: get
+      source: revision_id
+  sku:
+    -
+      plugin: get
+      source: sku
+  title:
+    -
+      plugin: get
+      source: title
+  type:
+    -
+      plugin: get
+      source: type
+  language:
+    -
+      plugin: get
+      source: language
+  uid:
+    -
+      plugin: get
+      source: uid
+  status:
+    -
+      plugin: get
+      source: status
+  created:
+    -
+      plugin: get
+      source: created
+  changed:
+    -
+      plugin: get
+      source: changed
+  data:
+    -
+      plugin: get
+      source: data
+  price:
+    -
+      plugin: commerce1_migrate_commerce_price
+      source: commerce_price
+  commerce_price:
+    -
+      plugin: commerce1_migrate_commerce_price
+      source: commerce_price
+  commerce_stock:
+    -
+      plugin: get
+      source: commerce_stock
+destination:
+  plugin: 'entity:commerce_product_variation'
+  destination_module: commerce_product
+  default_bundle: cd_priloha
+migration_dependencies:
+  required:
+    - upgrade_commerce1_product_variation_type
+  optional:
+    - upgrade_d7_field_instance

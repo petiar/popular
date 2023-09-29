@@ -1,0 +1,8 @@
+uuid: d73cebb0-7474-49d8-a8a1-3f068938466e
+langcode: sk
+status: true
+dependencies: {  }
+name: 'Skupina, hudobník'
+vid: skupina
+description: 'Slovník pre skupiny, hudobníkov, hudobné telesá a podobne.'
+weight: 0

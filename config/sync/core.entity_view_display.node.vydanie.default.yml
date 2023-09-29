@@ -1,0 +1,108 @@
+uuid: ab5de38f-3a2a-4edf-b016-f84309645b42
+langcode: sk
+status: true
+dependencies:
+  config:
+    - field.field.node.vydanie.field_cd_newsstand
+    - field.field.node.vydanie.field_cd_subscribers
+    - field.field.node.vydanie.field_cislo
+    - field.field.node.vydanie.field_content
+    - field.field.node.vydanie.field_pages
+    - field.field.node.vydanie.field_teaser
+    - field.field.node.vydanie.field_titulna_fotka
+    - field.field.node.vydanie.field_video
+    - field.field.node.vydanie.field_year
+    - node.type.vydanie
+  module:
+    - entity_reference_revisions
+    - text
+    - user
+id: node.vydanie.default
+targetEntityType: node
+bundle: vydanie
+mode: default
+content:
+  field_cd_newsstand:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 110
+    region: content
+  field_cd_subscribers:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 109
+    region: content
+  field_cislo:
+    type: number_integer
+    label: above
+    settings:
+      thousand_separator: ''
+      prefix_suffix: true
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  field_content:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 105
+    region: content
+  field_pages:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 107
+    region: content
+  field_teaser:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 108
+    region: content
+  field_titulna_fotka:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 104
+    region: content
+  field_video:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 111
+    region: content
+  field_year:
+    type: number_integer
+    label: above
+    settings:
+      thousand_separator: ''
+      prefix_suffix: true
+    third_party_settings: {  }
+    weight: 106
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  langcode: true

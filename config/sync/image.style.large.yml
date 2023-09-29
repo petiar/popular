@@ -1,0 +1,28 @@
+uuid: b1ad16d0-9a2b-423c-b160-1e0b9bbe19e1
+langcode: sk
+status: true
+dependencies:
+  config:
+    - crop.type.stvorec
+  module:
+    - crop
+_core:
+  default_config_hash: J2n0RpFzS0-bgSyxjs6rSdgxB1rb-bTAgqywNx_964M
+name: large
+label: 'Large (480×480)'
+effects:
+  ddd73aa7-4bd6-4c85-b600-bdf2b1628d1d:
+    uuid: ddd73aa7-4bd6-4c85-b600-bdf2b1628d1d
+    id: image_scale
+    weight: -9
+    data:
+      width: 480
+      height: 480
+      upscale: false
+  091d4558-ddf5-411d-bc37-78c0bb1548f5:
+    uuid: 091d4558-ddf5-411d-bc37-78c0bb1548f5
+    id: crop_crop
+    weight: -10
+    data:
+      crop_type: stvorec
+      automatic_crop_provider: null

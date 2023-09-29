@@ -1,0 +1,10 @@
+uuid: 39b84f39-f611-4c9a-91b3-3a5cae1bee9b
+langcode: sk
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: 7klS5IWXrwzVaPpYZFAs6wcx8U2FF1X73OfrtTsvuvE
+id: fallback
+label: 'Fallback date format'
+locked: true
+pattern: 'D, m/d/Y - H:i'

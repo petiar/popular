@@ -1,0 +1,37 @@
+uuid: 9fa569f0-351d-40e8-b17e-3da680bb4f22
+langcode: sk
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.rss
+    - field.field.node.article.field_article_type
+    - field.field.node.article.field_content
+    - field.field.node.article.field_referenced_release
+    - field.field.node.article.field_related_articles
+    - field.field.node.article.field_tags
+    - field.field.node.article.field_teaser
+    - field.field.node.article.field_titulna_fotka
+    - field.field.node.article.field_topic
+    - node.type.article
+  module:
+    - user
+_core:
+  default_config_hash: 2rIr6K5Q0UQ9khg0zE_CK-PtJH76UL-BDDZcZnZzwCc
+id: node.article.rss
+targetEntityType: node
+bundle: article
+mode: rss
+content:
+  links:
+    weight: 100
+    region: content
+hidden:
+  field_article_type: true
+  field_content: true
+  field_referenced_release: true
+  field_related_articles: true
+  field_tags: true
+  field_teaser: true
+  field_titulna_fotka: true
+  field_topic: true
+  langcode: true

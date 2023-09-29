@@ -1,0 +1,8 @@
+uuid: 2aac666a-af34-4879-aec8-1e59e198e089
+langcode: sk
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: U5VlGjd_SfV0Qm_EfnaynOfc549cNscFAx48JfYoMRI
+id: default
+label: Predvolené

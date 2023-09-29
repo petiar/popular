@@ -1,0 +1,10 @@
+uuid: 2cfd4678-fc32-4195-a6aa-e416a5ad4626
+langcode: sk
+status: true
+dependencies:
+  module:
+    - path_alias
+id: path_alias.token
+label: Token
+targetEntityType: path_alias
+cache: true

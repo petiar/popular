@@ -1,0 +1,9 @@
+uuid: e936eb71-0f86-45e7-98c6-c96bb4829b3f
+langcode: sk
+status: true
+dependencies: {  }
+currencyCode: USD
+name: 'americký dolár'
+numericCode: '840'
+symbol: USD
+fractionDigits: 2

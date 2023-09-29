@@ -1,0 +1,8 @@
+uuid: af48b3da-addb-4775-8702-4b0619cc9c24
+langcode: sk
+status: true
+dependencies: {  }
+name: 'Štýl článku'
+vid: styl_clanku
+description: ''
+weight: 0

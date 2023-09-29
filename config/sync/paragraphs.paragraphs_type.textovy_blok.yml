@@ -1,0 +1,10 @@
+uuid: be6644b7-b51c-43de-80d8-37af11d1b8e0
+langcode: sk
+status: true
+dependencies: {  }
+id: textovy_blok
+label: 'Textový blok'
+icon_uuid: null
+icon_default: null
+description: 'Tento paragraf slúži na vytvorenie bloku formátovaného textu.'
+behavior_plugins: {  }

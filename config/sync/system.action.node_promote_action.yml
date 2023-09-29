@@ -1,0 +1,13 @@
+uuid: 0b1df7df-ed8e-48a4-91c8-0ed0f73473e5
+langcode: sk
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: N0RDBTqiK4dKoN4p4oW2j0SGWycdHyALUe9M-Ofp89U
+id: node_promote_action
+label: 'Propagovať obsah na hlavnej stránke'
+type: node
+plugin: node_promote_action
+configuration: {  }

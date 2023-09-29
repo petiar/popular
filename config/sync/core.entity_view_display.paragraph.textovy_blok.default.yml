@@ -1,0 +1,22 @@
+uuid: b710ff3e-bc5b-49f9-bf57-bc296fde7b16
+langcode: sk
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.textovy_blok.field_text
+    - paragraphs.paragraphs_type.textovy_blok
+  module:
+    - text
+id: paragraph.textovy_blok.default
+targetEntityType: paragraph
+bundle: textovy_blok
+mode: default
+content:
+  field_text:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

@@ -1,0 +1,22 @@
+uuid: 1469202e-39fb-46e5-ad9d-38c57e9af751
+langcode: sk
+status: true
+dependencies:
+  module:
+    - help
+  theme:
+    - popular
+_core:
+  default_config_hash: J8qfgWWeml3LY1Yxw8gENETHobqkhRDWN-_u9AL0V80
+id: popular_help
+theme: popular
+region: content
+weight: -3
+provider: null
+plugin: help_block
+settings:
+  id: help_block
+  label: Pomoc
+  label_display: '0'
+  provider: help
+visibility: {  }

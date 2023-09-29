@@ -1,0 +1,10 @@
+uuid: bedd09f3-f152-4dea-8c1e-d3e0abaf7fef
+langcode: sk
+status: true
+dependencies:
+  module:
+    - menu_link_content
+id: menu_link_content.token
+label: Token
+targetEntityType: menu_link_content
+cache: true

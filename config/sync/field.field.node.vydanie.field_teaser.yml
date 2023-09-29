@@ -1,0 +1,26 @@
+uuid: dd396f83-3ded-43c0-b546-7141840ffed7
+langcode: sk
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_teaser
+    - filter.format.filtered_html
+    - filter.format.restricted_html
+    - node.type.vydanie
+  module:
+    - text
+id: node.vydanie.field_teaser
+field_name: field_teaser
+entity_type: node
+bundle: vydanie
+label: 'Krátky popis'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - filtered_html
+    - restricted_html
+field_type: text_long

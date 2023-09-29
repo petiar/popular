@@ -1,0 +1,39 @@
+uuid: d769fae5-398f-4b06-a81e-a1eea5a414ab
+langcode: sk
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.vydanie.field_cd_newsstand
+    - field.field.node.vydanie.field_cd_subscribers
+    - field.field.node.vydanie.field_cislo
+    - field.field.node.vydanie.field_content
+    - field.field.node.vydanie.field_pages
+    - field.field.node.vydanie.field_teaser
+    - field.field.node.vydanie.field_titulna_fotka
+    - field.field.node.vydanie.field_video
+    - field.field.node.vydanie.field_year
+    - node.type.vydanie
+  module:
+    - user
+id: node.vydanie.teaser
+targetEntityType: node
+bundle: vydanie
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_cd_newsstand: true
+  field_cd_subscribers: true
+  field_cislo: true
+  field_content: true
+  field_pages: true
+  field_teaser: true
+  field_titulna_fotka: true
+  field_video: true
+  field_year: true
+  langcode: true

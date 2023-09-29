@@ -1,0 +1,22 @@
+uuid: 5b371fb7-6cc8-47d0-b263-36e1e43c7459
+langcode: sk
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.galeria.field_images
+    - paragraphs.paragraphs_type.galeria
+id: paragraph.galeria.default
+targetEntityType: paragraph
+bundle: galeria
+mode: default
+content:
+  field_images:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

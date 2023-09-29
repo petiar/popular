@@ -1,0 +1,25 @@
+uuid: 385a5a3f-f1a3-4cd7-bfb8-e4fd3a24625f
+langcode: sk
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.textovy_blok.field_text
+    - paragraphs.paragraphs_type.textovy_blok
+  module:
+    - text
+id: paragraph.textovy_blok.default
+targetEntityType: paragraph
+bundle: textovy_blok
+mode: default
+content:
+  field_text:
+    type: text_textarea
+    weight: 0
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  status: true

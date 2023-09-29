@@ -1,0 +1,13 @@
+uuid: e8b001c3-a092-4268-9106-5b14ad304c82
+langcode: sk
+status: true
+dependencies: {  }
+id: cd
+label: CD
+traits: {  }
+locked: false
+description: 'Tu sa pridávajú CD.'
+variationType: cd_priloha
+variationTypes: {  }
+multipleVariations: true
+injectVariationFields: true

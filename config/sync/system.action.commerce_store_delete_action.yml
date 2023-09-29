@@ -1,0 +1,16 @@
+uuid: 0538b91a-7efb-4a95-8af8-bf411d49e56b
+langcode: sk
+status: true
+dependencies:
+  module:
+    - commerce_store
+  enforced:
+    module:
+      - commerce_store
+_core:
+  default_config_hash: jF3zps2fK-ebAbUv5-Sz1yk2oy_VEsEGCSsOWviHEjY
+id: commerce_store_delete_action
+label: 'Odstrániť obchod'
+type: commerce_store
+plugin: 'entity:delete_action:commerce_store'
+configuration: {  }

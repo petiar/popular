@@ -1,0 +1,41 @@
+uuid: 968a9f3e-1980-43f5-92b1-634154a96085
+langcode: sk
+status: true
+dependencies:
+  config:
+    - commerce_product.commerce_product_type.cd
+    - field.storage.commerce_product.field_content
+  module:
+    - entity_reference_revisions
+id: commerce_product.cd.field_content
+field_name: field_content
+entity_type: commerce_product
+bundle: cd
+label: Obsah
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles: null
+    negate: 1
+    target_bundles_drag_drop:
+      galeria:
+        weight: 6
+        enabled: false
+      obrazok:
+        weight: 7
+        enabled: false
+      odkaz_na_obsah:
+        weight: 8
+        enabled: false
+      textovy_blok:
+        weight: 9
+        enabled: false
+      video:
+        weight: 10
+        enabled: false
+field_type: entity_reference_revisions

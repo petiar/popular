@@ -1,0 +1,14 @@
+uuid: 9a8bf3bb-ed28-4417-bf56-588e3a73c86f
+langcode: sk
+status: true
+dependencies:
+  module:
+    - user
+_core:
+  default_config_hash: k3aUaZXGDuhkek2TZIee0PApOPTvYZLadziekdyHA5A
+id: user_search
+label: Používatelia
+path: user
+weight: 0
+plugin: user_search
+configuration: {  }

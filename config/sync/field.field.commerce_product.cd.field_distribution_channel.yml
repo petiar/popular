@@ -1,0 +1,21 @@
+uuid: 1f1a057f-2bf7-4360-aeb7-643059795027
+langcode: sk
+status: true
+dependencies:
+  config:
+    - commerce_product.commerce_product_type.cd
+    - field.storage.commerce_product.field_distribution_channel
+  module:
+    - options
+id: commerce_product.cd.field_distribution_channel
+field_name: field_distribution_channel
+entity_type: commerce_product
+bundle: cd
+label: 'Distribučný kanál'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

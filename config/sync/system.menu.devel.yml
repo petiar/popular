@@ -1,0 +1,13 @@
+uuid: 11eeba68-1165-4a61-b808-4a1b216b2d01
+langcode: sk
+status: true
+dependencies:
+  enforced:
+    module:
+      - devel
+_core:
+  default_config_hash: 3V-l1uuTcyirYOGLPZV5HWaDfr02uEbWZJIwc8Byz-c
+id: devel
+label: Vývoj
+description: 'Links related to Devel module.'
+locked: true

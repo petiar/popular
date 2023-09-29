@@ -1,0 +1,10 @@
+uuid: 1219e7e5-4f81-4cf8-a14d-f2a9b1d921b1
+langcode: sk
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: bqZsN31T2n0UjcbyCpOPi9D2iO0sAOHR7FnEs9qMvaA
+id: comment
+label: 'Predvolené komentáre'
+target_entity_type_id: node
+description: 'Povoliť komentovanie obsahu'

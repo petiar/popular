@@ -1,0 +1,10 @@
+uuid: c12f4cef-dcb1-4f79-8fe4-884388c5f5e3
+langcode: sk
+status: true
+dependencies:
+  module:
+    - media
+id: media.token
+label: Token
+targetEntityType: media
+cache: true

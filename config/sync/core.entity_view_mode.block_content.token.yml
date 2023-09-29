@@ -1,0 +1,10 @@
+uuid: bc9e6ce7-ab53-49c0-8940-94a46e87ef3b
+langcode: sk
+status: true
+dependencies:
+  module:
+    - block_content
+id: block_content.token
+label: Token
+targetEntityType: block_content
+cache: true

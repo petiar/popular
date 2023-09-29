@@ -1,0 +1,16 @@
+uuid: add1398d-6836-42fc-bb10-a849eaee5b72
+langcode: sk
+status: true
+dependencies:
+  module:
+    - commerce_order
+  enforced:
+    module:
+      - commerce_order
+_core:
+  default_config_hash: Cj_fREZCx0NVDUfo3pDHFMUuCGTzoag_MUFspBxr3AQ
+id: commerce_order_delete_action
+label: 'Odstrániť objednávku'
+type: commerce_order
+plugin: 'entity:delete_action:commerce_order'
+configuration: {  }

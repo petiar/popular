@@ -1,0 +1,65 @@
+uuid: b2b368e2-c2de-4d9a-81c4-61c2091a81d7
+langcode: sk
+status: true
+dependencies: {  }
+id: upgrade_commerce1_profile_revision_billing
+class: Drupal\migrate\Plugin\Migration
+field_plugin_method: null
+cck_plugin_method: null
+migration_tags:
+  - 'Drupal 7'
+  - Commerce
+  - Content
+migration_group: migrate_drupal_7
+label: 'Commerce customer profile (billing)'
+source:
+  plugin: commerce1_profile_revision
+  profile_type: billing
+process:
+  profile_id:
+    -
+      plugin: get
+      source: profile_id
+  revision_id:
+    -
+      plugin: get
+      source: revision_id
+  type:
+    -
+      plugin: static_map
+      source: type
+      bypass: true
+      map:
+        billing: customer
+  uid:
+    -
+      plugin: get
+      source: uid
+  status:
+    -
+      plugin: get
+      source: status
+  created:
+    -
+      plugin: get
+      source: created
+  changed:
+    -
+      plugin: get
+      source: changed
+  data:
+    -
+      plugin: get
+      source: data
+  address:
+    -
+      plugin: addressfield
+      source: commerce_customer_address
+destination:
+  plugin: 'entity:profile'
+  destination_module: profile
+  default_bundle: billing
+migration_dependencies:
+  required:
+    - upgrade_commerce1_profile_billing
+  optional: {  }

@@ -1,0 +1,23 @@
+uuid: f572725f-e327-4de2-95cb-c5d8a31a0798
+langcode: sk
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_year
+    - node.type.vydanie
+id: node.vydanie.field_year
+field_name: field_year
+entity_type: node
+bundle: vydanie
+label: Rok
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: 1900
+  max: 2100
+  prefix: ''
+  suffix: ''
+field_type: integer

@@ -1,0 +1,20 @@
+uuid: 0e93b99b-fdff-4c22-97a9-202358cbd0d7
+langcode: sk
+status: true
+dependencies:
+  theme:
+    - popular
+_core:
+  default_config_hash: ee5WLc-r4zs1QoWYrtXraSCAzpAXeKe1Otn6mZuh4Vg
+id: popular_page_title
+theme: popular
+region: content
+weight: -6
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Názov stránky'
+  label_display: '0'
+  provider: core
+visibility: {  }

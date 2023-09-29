@@ -1,0 +1,10 @@
+uuid: ed7eb3e8-58f6-479f-9350-110070bf9b7a
+langcode: sk
+status: true
+dependencies: {  }
+id: product
+label: Product
+traits: {  }
+locked: false
+orderItemType: product
+generateTitle: false

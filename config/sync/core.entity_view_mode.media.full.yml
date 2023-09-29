@@ -1,0 +1,12 @@
+uuid: 6bf740be-2fdb-4b70-9119-70f2be910ac0
+langcode: sk
+status: false
+dependencies:
+  module:
+    - media
+_core:
+  default_config_hash: 6NBUEuGmlkClK8Fb76tSMMpO2eZ4LWCBdbUk4z7CuP0
+id: media.full
+label: 'Celý obsah'
+targetEntityType: media
+cache: true

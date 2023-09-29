@@ -1,0 +1,26 @@
+uuid: 26c68fb6-a2c2-4a30-9cef-79b7eea4c84c
+langcode: sk
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_teaser
+    - filter.format.filtered_html
+    - filter.format.restricted_html
+    - node.type.article
+  module:
+    - text
+id: node.article.field_teaser
+field_name: field_teaser
+entity_type: node
+bundle: article
+label: 'Teaser k článku'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats:
+    - filtered_html
+    - restricted_html
+field_type: text_long

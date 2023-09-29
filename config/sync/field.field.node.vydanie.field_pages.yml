@@ -1,0 +1,29 @@
+uuid: 501a8539-c2b2-4bcd-b8fb-0a339487c6b8
+langcode: sk
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_pages
+    - media.type.image
+    - node.type.vydanie
+id: node.vydanie.field_pages
+field_name: field_pages
+entity_type: node
+bundle: vydanie
+label: Stránky
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

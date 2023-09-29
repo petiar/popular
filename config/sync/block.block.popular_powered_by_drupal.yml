@@ -1,0 +1,22 @@
+uuid: 91a2289c-7142-4157-b1de-def3df8aef87
+langcode: sk
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - popular
+_core:
+  default_config_hash: UG6XTBK-lkmbfmks6snGooYbWYmbc9fV3MCf-iCbOi4
+id: popular_powered_by_drupal
+theme: popular
+region: footer
+weight: 0
+provider: null
+plugin: system_powered_by_block
+settings:
+  id: system_powered_by_block
+  label: 'Beží na Drupale'
+  label_display: '0'
+  provider: system
+visibility: {  }

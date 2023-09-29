@@ -1,0 +1,9 @@
+uuid: e7859f91-734e-4b7f-87e0-4679604d7bbf
+langcode: sk
+status: true
+dependencies: {  }
+id: sk
+label: Slovak
+direction: ltr
+weight: 1
+locked: false
