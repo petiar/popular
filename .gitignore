@@ -44,3 +44,4 @@ sites/simpletest
 # simpletest
 
 .DS_Store
+/web/modules/contrib/
