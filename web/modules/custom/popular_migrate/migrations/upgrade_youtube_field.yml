@@ -1,0 +1,34 @@
+langcode: sk
+status: true
+dependencies: {  }
+id: upgrade_youtube_field
+class: Drupal\migrate\Plugin\Migration
+field_plugin_method: null
+cck_plugin_method: null
+migration_tags:
+  - 'Drupal 7'
+  - Content
+migration_group: migrate_drupal_7
+label: 'Youtube Field migration'
+source:
+  plugin: youtube
+  constants:
+    bundle: remote_video
+process:
+  bundle:
+    -
+      plugin: get
+      source: constants/bundle
+  field_media_oembed_video/value:
+    -
+      plugin: media_internet_field_value
+      source: input
+  name:
+    -
+      plugin: get
+      source: '@field_media_oembed_video/value'
+destination:
+  plugin: 'entity:media'
+migration_dependencies:
+  required: {  }
+  optional: {  }

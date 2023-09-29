@@ -1,0 +1,152 @@
+langcode: en
+status: true
+dependencies: {  }
+id: upgrade_vydanie
+class: Drupal\node\Plugin\migrate\D7NodeTranslation
+field_plugin_method: null
+cck_plugin_method: null
+migration_tags:
+  - 'Drupal 7'
+  - Content
+migration_group: migrate_drupal_7
+label: 'Node complete (Vydanie)'
+source:
+  plugin: d7_node_complete
+  node_type: vydanie
+process:
+  nid:
+    -
+      plugin: get
+      source: tnid
+  vid:
+    -
+      plugin: get
+      source: vid
+  langcode:
+    -
+      plugin: default_value
+      source: language
+      default_value: und
+  title:
+    -
+      plugin: get
+      source: title
+  uid:
+    -
+      plugin: get
+      source: node_uid
+  status:
+    -
+      plugin: get
+      source: status
+  created:
+    -
+      plugin: get
+      source: created
+  changed:
+    -
+      plugin: get
+      source: timestamp
+  promote:
+    -
+      plugin: get
+      source: promote
+  sticky:
+    -
+      plugin: get
+      source: sticky
+  revision_uid:
+    -
+      plugin: get
+      source: revision_uid
+  revision_log:
+    -
+      plugin: get
+      source: log
+  revision_timestamp:
+    -
+      plugin: get
+      source: timestamp
+  content_translation_source:
+    -
+      plugin: get
+      source: source_langcode
+  comment_node_vydanie/0/status:
+    -
+      plugin: get
+      source: comment
+  field_cislo:
+    -
+      plugin: get
+      source: field_vydanie_cislo
+  field_titulna_fotka:
+    -
+      plugin: sub_process
+      source: field_titulka
+      process:
+        target_id:
+          plugin: migration_lookup
+          migration: upgrade_files_to_media_image
+          source: fid
+  paragraph_text:
+    plugin: migration_lookup
+    migration: upgrade_paragraph_obsah
+    source: nid
+  field_content:
+    plugin: sub_process
+    source:
+      - '@paragraph_text'
+    process:
+      target_id: '0'
+      target_revision_id: '1'
+  field_year:
+    -
+      plugin: get
+      source: field_vydanie_rok
+  field_video:
+    -
+      plugin: sub_process
+      source: field_vydanie_youtube
+      process:
+        target_id:
+          plugin: migration_lookup
+          migration: upgrade_youtube_field
+          source: input
+  field_pages:
+    -
+      plugin: sub_process
+      source: field_vydanie_stranky
+      process:
+        target_id:
+          plugin: migration_lookup
+          migration: upgrade_files_to_media_image
+          source: fid
+  field_teaser:
+    -
+      plugin: get
+      source: field_vydanie_popis_do_bloku
+  field_cd_subscribers:
+    -
+      plugin: sub_process
+      source: field_vydanie_cd_predplatitelia
+      process:
+        target_id:
+          plugin: migration_lookup
+          migration: upgrade_commerce_product_cd
+          source: nid
+  field_cd_newsstand:
+    -
+      plugin: sub_process
+      source: field_vydanie_cd_stanky
+      process:
+        target_id:
+          plugin: migration_lookup
+          migration: upgrade_commerce_product_cd
+          source: nid
+destination:
+  plugin: 'entity_complete:node'
+  translations: true
+  default_bundle: vydanie
+migration_dependencies:
+  required: [ ]
+  optional: [ ]

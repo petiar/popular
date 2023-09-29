@@ -22,8 +22,10 @@ sites/*/settings*.php
 sites/*/services*.yml
 
 # Ignore paths that contain user-generated content.
-sites/*/files
-sites/*/private
+/web/sites/*/files
+/web/sites/*/private
+
+/web/modules/contrib
 
 # Ignore multi-site test environment.
 sites/simpletest

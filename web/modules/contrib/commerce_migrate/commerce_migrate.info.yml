@@ -1,0 +1,14 @@
+name: Commerce Migrate
+type: module
+description: Provides various Commerce-specific Migrate handlers.
+core_version_requirement: '>=9.3 || 10'
+package: Commerce (contrib)
+dependencies:
+  - drupal:migrate
+  - drupal:telephone
+  - migrate_plus:migrate_plus
+
+# Information added by Drupal.org packaging script on 2023-07-30
+version: '4.0.0-alpha1'
+project: 'commerce_migrate'
+datestamp: 1690703189

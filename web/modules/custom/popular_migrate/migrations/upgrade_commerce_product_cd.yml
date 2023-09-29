@@ -1,0 +1,114 @@
+langcode: sk
+status: true
+dependencies: {  }
+id: upgrade_commerce_product_cd
+class: Drupal\migrate\Plugin\Migration
+field_plugin_method: null
+cck_plugin_method: null
+migration_tags:
+  - 'Drupal 7'
+  - Commerce
+  - Content
+migration_group: migrate_drupal_7
+label: 'Commerce product (cd)'
+source:
+  plugin: commerce1_product_display
+  product_type: cd
+process:
+  product_id:
+    -
+      plugin: get
+      source: nid
+  title:
+    -
+      plugin: get
+      source: title
+  type:
+    -
+      plugin: migration_lookup
+      migration: upgrade_commerce1_product_type
+      source: type
+  uid:
+    -
+      plugin: get
+      source: uid
+  body:
+    -
+      plugin: get
+      source: body
+  status:
+    -
+      plugin: get
+      source: status
+  created:
+    -
+      plugin: get
+      source: created
+  changed:
+    -
+      plugin: get
+      source: changed
+  path:
+    -
+      plugin: get
+      source: path
+  variations:
+    -
+      plugin: migration_lookup
+      migration:
+        - upgrade_commerce1_product_variation_cd_priloha
+        - upgrade_commerce1_product_variation_product
+      source: variations_field
+  field_band:
+    -
+      plugin: get
+      source: field_cd_skupina
+  field_released_year:
+    -
+      plugin: get
+      source: field_cd_rok_vydania
+  field_music_label:
+    -
+      plugin: get
+      source: field_cd_vydavatelstvo
+  field_tags:
+    -
+      plugin: sub_process
+      source: field_cd_tagy
+      process:
+        target_id: tid
+  field_featured_image:
+    -
+      plugin: sub_process
+      source: field_cd_booklet
+      process:
+        target_id:
+          plugin: migration_lookup
+          migration: upgrade_files_to_media_image
+          source: fid
+  paragraph_text:
+    plugin: migration_lookup
+    migration: upgrade_paragraphs_cd_content
+    source: nid
+  field_content:
+    plugin: sub_process
+    source:
+      - '@paragraph_text'
+    process:
+      target_id: '0'
+      target_revision_id: '1'
+  field_distribution_channel:
+    -
+      plugin: get
+      source: field_stav_cd
+destination:
+  plugin: 'entity:commerce_product'
+  destination_module: commerce_product
+  default_bundle: cd
+migration_dependencies:
+  required:
+    - upgrade_commerce1_store
+    - upgrade_commerce1_product_variation_cd_priloha
+    - upgrade_commerce1_product_variation_product
+    - upgrade_commerce1_product_type
+    - upgrade_files_to_media_image

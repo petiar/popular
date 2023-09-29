@@ -1,0 +1,139 @@
+langcode: en
+status: true
+dependencies: {  }
+id: upgrade_article
+class: Drupal\node\Plugin\migrate\D7NodeTranslation
+field_plugin_method: null
+cck_plugin_method: null
+migration_tags:
+  - 'Drupal 7'
+  - Content
+migration_group: migrate_drupal_7
+label: 'Node complete (Clanok)'
+source:
+  plugin: d7_node_complete
+  node_type: aktualita
+process:
+  nid:
+    -
+      plugin: get
+      source: tnid
+  vid:
+    -
+      plugin: get
+      source: vid
+  langcode:
+    -
+      plugin: default_value
+      source: language
+      default_value: und
+  title:
+    -
+      plugin: get
+      source: title
+  uid:
+    -
+      plugin: get
+      source: node_uid
+  status:
+    -
+      plugin: get
+      source: status
+  created:
+    -
+      plugin: get
+      source: created
+  changed:
+    -
+      plugin: get
+      source: timestamp
+  promote:
+    -
+      plugin: get
+      source: promote
+  sticky:
+    -
+      plugin: get
+      source: sticky
+  revision_uid:
+    -
+      plugin: get
+      source: revision_uid
+  revision_log:
+    -
+      plugin: get
+      source: log
+  revision_timestamp:
+    -
+      plugin: get
+      source: timestamp
+  content_translation_source:
+    -
+      plugin: get
+      source: source_langcode
+  comment_node_vydanie/0/status:
+    -
+      plugin: get
+      source: comment
+  field_titulna_fotka:
+    -
+      plugin: sub_process
+      source: field_image
+      process:
+        target_id:
+          plugin: migration_lookup
+          migration: upgrade_files_to_media_image
+          source: fid
+  paragraph_text:
+    plugin: migration_lookup
+    migration: upgrade_paragraph_obsah_clanok
+    source: nid
+  paragraph_gallery:
+    plugin: migration_lookup
+    migration: upgrade_paragraph_galeria_clanok
+    source: nid
+  field_content:
+    plugin: sub_process
+    source:
+      - '@paragraph_text'
+      - '@paragraph_gallery'
+    process:
+      target_id: '0'
+      target_revision_id: '1'
+  field_teaser:
+    -
+      plugin: sub_process
+      source: body
+      process:
+        value: summary
+  field_tags:
+    -
+      plugin: sub_process
+      source: field_tags
+      process:
+        target_id: tid
+  field_referenced_release:
+    -
+      plugin: sub_process
+      source: field_clanok_vydanie
+      process:
+        target_id: nid
+  field_topic:
+    -
+      plugin: sub_process
+      source: field_typ_clanku
+      process:
+        target_id: tid
+  field_related_articles:
+    -
+      plugin: sub_process
+      source: field_clanok_suvisiace
+      process:
+        target_id: nid
+destination:
+  plugin: 'entity_complete:node'
+  translations: true
+  default_bundle: article
+migration_dependencies:
+  required: [ ]
+  optional: [ ]

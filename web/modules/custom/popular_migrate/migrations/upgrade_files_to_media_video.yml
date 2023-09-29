@@ -1,0 +1,38 @@
+id: upgrade_files_to_media_video
+class: Drupal\migrate\Plugin\Migration
+migration_tags:
+  - 'Drupal 7'
+  - Content
+  - Vajnory
+  - Files
+migration_group: migrate_drupal_7
+label: 'Migrate Media image entities'
+source:
+  plugin: d7_file_by_type
+  scheme: public
+  type: video
+  constants:
+    source_base_path: /path/to/your/drupal7/webroot
+process:
+  field_media_video_file/target_id:
+    -
+      plugin: migration_lookup
+      migration: upgrade_files
+      source: fid
+    -
+      plugin: skip_on_empty
+      method: row
+  field_media_video_file/display:
+    plugin: default_value
+    default_value: 1
+  field_media_video_file/description: filename
+  status: status
+  created: timestamp
+  changed: timestamp
+  uid: uid
+destination:
+  plugin: 'entity:media'
+  default_bundle: video
+migration_dependencies:
+  required:
+    - upgrade_files

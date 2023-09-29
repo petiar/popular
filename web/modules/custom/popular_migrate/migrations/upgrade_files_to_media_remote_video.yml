@@ -1,0 +1,30 @@
+id: upgrade_files_to_media_remote_video
+class: Drupal\migrate\Plugin\Migration
+migration_tags:
+  - 'Drupal 7'
+  - Content
+  - Files
+migration_group: migrate_drupal_7
+label: 'Migrate Media image entities'
+source:
+  plugin: d7_file
+  scheme: youtube
+  type: video
+  constants:
+    source_base_path: /path/to/your/drupal7/webroot
+process:
+  name: filename
+  field_media_oembed_video/value:
+    -
+      plugin: youtube
+      source: uri
+  status: status
+  created: timestamp
+  changed: timestamp
+  uid: uid
+destination:
+  plugin: 'entity:media'
+  default_bundle: remote_video
+migration_dependencies:
+  required:
+    - upgrade_files

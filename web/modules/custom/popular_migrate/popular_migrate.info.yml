@@ -1,0 +1,8 @@
+name: Popular Migrate
+type: module
+description: Migration stuff for Popular.sk
+package: Popular
+core_version_requirement: ^9 || ^10
+dependencies:
+  - migrate_upgrade
+  - migrate_plus

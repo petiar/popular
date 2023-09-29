@@ -1,0 +1,63 @@
+langcode: sk
+status: true
+dependencies: {  }
+id: upgrade_commerce_product_variation_type
+class: Drupal\migrate\Plugin\Migration
+field_plugin_method: null
+cck_plugin_method: null
+migration_tags:
+  - 'Drupal 7'
+  - Commerce
+  - Configuration
+migration_group: migrate_drupal_7
+label: 'Commerce product variation type'
+source:
+  plugin: commerce1_product_type
+  constants:
+    generate_title: false
+    line_item_type: product_variation
+    order_item_type: default
+process:
+  id:
+    -
+      plugin: get
+      source: type
+  revision:
+    -
+      plugin: get
+      source: revision
+  type:
+    -
+      plugin: get
+      source: type
+  label:
+    -
+      plugin: get
+      source: name
+  description:
+    -
+      plugin: get
+      source: description
+  help:
+    -
+      plugin: get
+      source: help
+  generateTitle:
+    -
+      plugin: get
+      source: constants/generate_title
+  lineItemType:
+    -
+      plugin: get
+      source: constants/line_item_type
+  orderItemType:
+    -
+      plugin: default_value
+      source: line_item_type
+      default_value: default
+destination:
+  plugin: 'entity:commerce_product_variation_type'
+  destination_module: commerce_product
+migration_dependencies:
+  required: {  }
+  optional: {  }
